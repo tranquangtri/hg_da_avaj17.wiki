@@ -1,5 +1,3 @@
-### Hướng dẫn biên dịch và cài đặt
-Môi trường: JDK 1.8
 ### Kịch bản client-server trước lúc bắt đầu chơi
 | STT  | Client 1-4    | Server      |
 |:----:|:-------------|:-----------|
